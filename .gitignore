@@ -1,6 +1,10 @@
 /*
 !/.gitignore
+!/.gitattributes
+!/GUIA_PROYECTO.md
+!/requirements.txt
 !/custom_addons/
+!/docs/
 
 .venv/
 __pycache__/
