@@ -1,10 +1,10 @@
 /*
 !/.gitignore
-!/.gitattributes
-!/GUIA_PROYECTO.md
-!/requirements.txt
 !/custom_addons/
+<<<<<<< HEAD
 !/docs/
+=======
+>>>>>>> 395ccfdc (Configurar gitignore y completar modulo Biblioteca)
 
 .venv/
 __pycache__/
