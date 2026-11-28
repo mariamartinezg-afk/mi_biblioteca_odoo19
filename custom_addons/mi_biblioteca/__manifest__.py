@@ -14,6 +14,7 @@
         'views/tema_views.xml',
         'views/prestamo_views.xml',
         'views/res_partner_views.xml',
+        'report/prestamo_report.xml',
     ],
     'application': True,
 }
